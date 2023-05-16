@@ -1,6 +1,6 @@
-**Week-1 										Session - 1     Friday, 19-05-2023 | 09:00 AM - 12:00 PM **
+**Week-1 										Session - 1:     Friday, 19-05-2023 | 09:00 AM - 12:00 PM**
 
-**Session Name: Technology Learning Session , Duration: 3 hours**
+**Session Name: # Technology Learning Session , Duration: 3 hours**
 **Orientation, Virtual Training methodology**
 
 I. Introduction (10 minutes)
