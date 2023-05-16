@@ -1,7 +1,7 @@
-**Week-1 										Session - 1:     Friday, 19-05-2023 | 09:00 AM - 12:00 PM**
+# **Week-1 										Session - 1:     Friday, 19-05-2023 | 09:00 AM - 12:00 PM**
 
-**Session Name: # Technology Learning Session , Duration: 3 hours**
-**Orientation, Virtual Training methodology**
+##  **Session Name: # Technology Learning Session , Duration: 3 hours**
+##  **Orientation, Virtual Training methodology**
 
 I. Introduction (10 minutes)
    A. Welcome and icebreaker
@@ -43,9 +43,9 @@ VII. Conclusion and Q&A (20 minutes)
    A. Summary of key takeaways
    B. Q&A session
    C. Closing remarks
-**Week-1 										Session - 2**
-**Session Name: Industrial Experience Session , Duration: 2 hours**
-**Technical documents and project development on industry level**
+# **Week-1 										Session - 2**
+## **Session Name: Industrial Experience Session , Duration: 2 hours**
+## **Technical documents and project development on industry level**
 
 
 1. Project Plan: This document outlines the scope of the project, its objectives, deliverables, timelines, and resources required for its successful completion.
@@ -70,9 +70,9 @@ For an industry-level project development, the steps could include:
 
 5. Deployment and Maintenance: Deploy the system to the production environment. Provide ongoing maintenance and support to ensure its continued functionality and performance.
 
-**Week-2 										Session - 3**
-**Session Name: Technology Learning Session , Duration: 3 hours**
-**Technology Stack Learning **
+# **Week-2 										Session - 3**
+## **Session Name: Technology Learning Session , Duration: 3 hours**
+## **Technology Stack Learning **
 
 API Development Project: 
 
@@ -146,9 +146,9 @@ Middleware Development Project:
 
 
 
-Week-2 										Session - 4
-Session Name: Technology Learning Session , Duration: 2 hours
-Technical documents and project development on industry level
+# Week-2 										Session - 4
+## Session Name: Technology Learning Session , Duration: 2 hours
+## Technical documents and project development on industry level
 
 
 API and Middleware development using the following features.
@@ -203,9 +203,9 @@ These features will provide users with a comprehensive banking experience that i
 
 
 
-Week-3 										Session - 5
-Session Name: Technology Learning Session , Duration: 3 hours
-Technology Stack Learning
+# Week-3 										Session - 5
+## Session Name: Technology Learning Session , Duration: 3 hours
+## Technology Stack Learning
 
 Developing a mobile application for Pubali Bank:
 
@@ -226,9 +226,9 @@ Developing a mobile application for Pubali Bank:
 
 
 
-Week-3 										Session - 6
-Session Name: Technology Learning Session , Duration: 2 hours
-Technical documents and project development on industry level
+# Week-3 										Session - 6
+## Session Name: Technology Learning Session , Duration: 2 hours
+## Technical documents and project development on industry level
 
 Apps development and API Integration using the following features.
 
