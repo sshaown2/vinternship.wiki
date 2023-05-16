@@ -1,4 +1,14 @@
-**Week-1 										Session - 1**
+**Week-1 										Session - 1** <html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Friday, 19-05-2023 | 09:00 AM - 12:00 PM
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
 **Session Name: Technology Learning Session , Duration: 3 hours**
 **Orientation, Virtual Training methodology**
 
