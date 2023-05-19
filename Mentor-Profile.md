@@ -693,8 +693,7 @@ double #595959 .75pt;mso-border-bottom-themecolor:text1;mso-border-bottom-themet
 
 <h1 style='margin-top:0in'><w:Sdt ShowingPlcHdr="t" Temporary="t"
  DocPart="3FD90D192B1F4D6D958BA6EEFD7C793A" Title="Experience heading:"
- SdtTag="Experience heading:" ID="899876606">Experience</w:Sdt> 12 Years and 1
-month<o:p></o:p></h1>
+ SdtTag="Experience heading:" ID="899876606">Experience</w:Sdt> 12 Years<o:p></o:p></h1>
 
 </div>
 
