@@ -327,77 +327,7 @@ href="file:///C:\Users\sshao\AppData\Local\Temp\msohtmlclip1\01\clip_colorscheme
 href="file:///C:\Users\sshao\AppData\Local\Temp\msohtmlclip1\01\clip_plchdr.htm">
 
 <!--[if gte mso 10]>
-<style>
- /* Style Definitions */
- table.MsoNormalTable
-	{mso-style-name:"Table Normal";
-	mso-tstyle-rowband-size:0;
-	mso-tstyle-colband-size:0;
-	mso-style-noshow:yes;
-	mso-style-priority:99;
-	mso-style-parent:"";
-	mso-padding-alt:0in 5.4pt 0in 5.4pt;
-	mso-para-margin-top:0in;
-	mso-para-margin-right:.4in;
-	mso-para-margin-bottom:5.0pt;
-	mso-para-margin-left:0in;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri","sans-serif";
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Vrinda;
-	mso-bidi-theme-font:minor-bidi;
-	color:#595959;
-	mso-themecolor:text1;
-	mso-themetint:166;
-	mso-fareast-language:JA;
-	mso-bidi-language:AR-SA;}
-table.ResumeTable
-	{mso-style-name:"Resume Table";
-	mso-tstyle-rowband-size:0;
-	mso-tstyle-colband-size:0;
-	mso-style-priority:99;
-	mso-style-unhide:no;
-	mso-padding-alt:.1in 0in 0in 0in;
-	mso-para-margin-top:0in;
-	mso-para-margin-right:.4in;
-	mso-para-margin-bottom:5.0pt;
-	mso-para-margin-left:0in;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri","sans-serif";
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Vrinda;
-	mso-bidi-theme-font:minor-bidi;
-	color:#595959;
-	mso-themecolor:text1;
-	mso-themetint:166;
-	mso-fareast-language:JA;
-	mso-bidi-language:AR-SA;}
-table.ResumeTableFirstRow
-	{mso-style-name:"Resume Table";
-	mso-table-condition:first-row;
-	mso-style-priority:99;
-	mso-style-unhide:no;
-	mso-tstyle-border-top:cell-none;
-	mso-tstyle-border-left:cell-none;
-	mso-tstyle-border-bottom:cell-none;
-	mso-tstyle-border-right:cell-none;
-	mso-tstyle-diagonal-down:cell-none;
-	mso-tstyle-diagonal-up:cell-none;
-	mso-tstyle-border-insideh:cell-none;
-	mso-tstyle-border-insidev:cell-none;
-	line-height:normal;
-	word-break:normal;
-	font-size:11.0pt;
-	mso-ansi-font-size:11.0pt;}
-</style>
+
 <![endif]-->
 </head>
 
