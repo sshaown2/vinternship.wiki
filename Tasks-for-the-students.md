@@ -11,7 +11,6 @@
    - Task: Write efficient PL/SQL queries for retrieving and manipulating data from the database.
    - Details: The student will write complex SQL queries to fetch data related to the savings schemes, perform aggregations, and handle business rules. They will focus on optimizing query performance for better efficiency.
 
-# Group Tasks:
 ### 4. Integration of Database Objects with ASP.NET
    - Task: Connect the database objects with the ASP.NET backend of the fund management system.
    - Details: The group will collaborate to establish connections between the database and the ASP.NET application. They will work on creating models, mapping database tables to classes, and implementing data access logic.
